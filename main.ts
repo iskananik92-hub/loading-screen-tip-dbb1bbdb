@@ -1,9 +1,30 @@
 import { mkdirSync, writeFileSync } from "node:fs";
+import { join } from "node:path";
 
-// One loading-screen tip for surviving everyday adult life:
-// a single sentence, at most 25 words, written to /output/entry.txt.
 const tip =
-  "Leave one mug in the sink at 11pm; by 7am it will have recruited three plates and a soaking pan you do not own.";
+  "Tip: buy toilet paper before your last roll, because discovering zero at 6:47 AM unlocks a boss fight nobody queued for.";
 
-mkdirSync("/output", { recursive: true });
-writeFileSync("/output/entry.txt", tip + "\n", "utf8");
+// Self-check against the gate before writing anything: the entry must be
+// non-blank, 1-160 characters, at most 25 words, and free of newline or
+// other control characters (it is a single-sentence loading-screen tip).
+function checkEntry(entry: string): void {
+  if (entry.trim().length === 0) {
+    throw new Error("entry must not be blank or only whitespace");
+  }
+  if (entry.length > 160) {
+    throw new Error(`entry must be at most 160 characters, got ${entry.length}`);
+  }
+  const wordCount = entry.trim().split(/\s+/).length;
+  if (wordCount > 25) {
+    throw new Error(`entry must be at most 25 words, got ${wordCount}`);
+  }
+  if (/[\u0000-\u001F\u007F]/.test(entry)) {
+    throw new Error("entry must not contain newline or control characters");
+  }
+}
+
+checkEntry(tip);
+
+const outputDir = process.env.MAKEFUN_OUTPUT_DIR || "/output";
+mkdirSync(outputDir, { recursive: true });
+writeFileSync(join(outputDir, "entry.txt"), tip, "utf8");

@@ -1,0 +1,27 @@
+Funniest Loading Screen Tip for Real Life Wins — rewrite candidates
+Previous line ranked 1692 of 2394 (too generic); this rewrite avoids the old mug-in-the-sink line entirely.
+Gate: single sentence, 1-160 characters, at most 25 words. Aim: 18-24 words, 110-155 characters.
+Winner pattern: one concrete specific detail, a clear mechanism, a second twist in the final words.
+
+Candidates (words / characters):
+1. (20 words / 113 characters) Tip: fold the clean laundry within 24 hours, or the chair becomes its permanent address and you become the guest.
+2. (21 words / 119 characters) Tip: check your inbox once at 9 AM sharp; every extra refresh spawns three new emails marked 'quick question' by lunch.
+3. (22 words / 117 characters) Tip: pay rent on the 1st, because the 31st is just the 1st wearing a fake moustache and already holding your deposit.
+4. (21 words / 120 characters) Tip: buy toilet paper before your last roll, because discovering zero at 6:47 AM unlocks a boss fight nobody queued for.
+5. (22 words / 116 characters) Tip: set three alarms for 7:00 sharp, because the first two are just trailers for the film where you are late again.
+6. (22 words / 117 characters) Tip: water the poor plant on Sunday, or by Thursday it will file a complaint and quietly move in with your neighbour.
+7. (20 words / 128 characters) Tip: label leftovers with Tuesday's date, because by Friday every container becomes a science experiment you are afraid to open.
+
+Pairwise comparison (chore specificity / mechanism / twist / loading-screen voice / clean landing):
+- 1 vs 7: Both are household-chore tips with day-level detail. 1 wins on twist (you become the guest in your own home) over 7's familiar "science experiment" image, which is a well-worn joke; 7 wins on length but lands softer.
+- 2 vs 5: Both use clock times and game/film framing. 2's "spawns" and 'quick question' are specific and loading-screen flavoured; 5's trailer metaphor is quotable but the mechanism (alarms as trailers) needs a beat longer to parse. 2 edges 5 on first-read landing.
+- 3 vs 6: Both personify a deadline. 3's fake-moustache image is the most visual of the set, but "already holding your deposit" muddies the mechanism (a landlord holds the deposit anyway). 6 is cleaner but gentler and less quotable. 3 edges 6 on laugh, loses points on mechanism clarity.
+- 4 vs 1: 1 is highly relatable (the laundry chair) but the chair-as-address idea is a common observation. 4 pairs an equally familiar indignity with a precise time (6:47 AM), a zero-count discovery, and game language (unlocks, boss fight, queued) that is native to loading screens. 4 wins on voice and specificity.
+- 4 vs 2: Both use game verbs (spawns / unlocks). 2's inbox is work-generic and "by lunch" is a soft ending; 4's final words "nobody queued for" deliver the second twist right at the end, exactly where the winner pattern wants it. 4 wins.
+- 4 vs 3 (final): 3 has the strongest single image, but its mechanism wobbles and rent is a bigger, less "small chore" subject. 4 is a small familiar adult indignity, second person ("your last roll"), fake-helpful ("Tip: buy... before"), one clean turn, and lands instantly. 4 wins.
+- 5 vs 7, 6 vs 1, 2 vs 3, 5 vs 6: checked for completeness; none beats 4 on the combined criteria — 5 and 6 are charming but lower-stakes, 7 is familiar, 2 and 3 each have one soft spot (ending / mechanism) that 4 does not.
+
+Pick: candidate 4.
+Tip: buy toilet paper before your last roll, because discovering zero at 6:47 AM unlocks a boss fight nobody queued for.
+21 words, 120 characters, single sentence.
+Why: concrete detail (your last roll, zero, 6:47 AM), clear mechanism (skip restocking -> discover zero -> consequence), second twist in the final words ("nobody queued for"), second-person fake-helpful loading-screen voice, quotable on re-read.
